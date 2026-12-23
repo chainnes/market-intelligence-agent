@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Market Intelligence Agent</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">Chainnes research desk</p>
+      <h1>Market Intelligence Agent</h1>
+    </div>
+    <div class="topbar-actions">
+      <span id="mode-pill" class="pill">Mode: loading</span>
+      <button id="run-pipeline" type="button">Run pipeline</button>
+    </div>
+  </header>
+
+  <p class="banner" role="status">
+    SAMPLE / SYNTHETIC DATA — competitor names, headlines, and pages in this MVP are fictional demo records. No paid API keys are required.
+  </p>
+
+  <nav class="tabs" aria-label="Dashboard sections">
+    <button class="tab is-active" data-view="overview" type="button">Overview</button>
+    <button class="tab" data-view="briefs" type="button">Briefs</button>
+    <button class="tab" data-view="signals" type="button">Signals</button>
+    <button class="tab" data-view="alerts" type="button">Alerts</button>
+  </nav>
+
+  <main id="main">
+    <section id="view-overview" class="view is-active">
+      <div class="stat-grid" id="stat-grid"></div>
+      <div class="split">
+        <article class="panel">
+          <h2>Latest run</h2>
+          <div id="latest-run" class="muted">Loading pipeline status…</div>
+        </article>
+        <article class="panel">
+          <h2>Watchlist</h2>
+          <ul id="competitor-list" class="plain-list"></ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="view-briefs" class="view">
+      <div class="toolbar">
+        <label>
+          Competitor
+          <select id="brief-filter">
+            <option value="">All briefs</option>
+          </select>
+        </label>
+      </div>
+      <div class="split">
+        <div id="brief-list" class="stack"></div>
+        <article class="panel" id="brief-detail">
+          <h2>Select a brief</h2>
+          <p class="muted">Choose a brief to read the headline, implications, and supporting signals.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="view-signals" class="view">
+      <div class="toolbar">
+        <label>
+          Search
+          <input id="signal-search" type="search" placeholder="Filter sample headlines">
+        </label>
+        <label>
+          Competitor
+          <select id="signal-competitor">
+            <option value="">All competitors</option>
+          </select>
+        </label>
+        <label>
+          Type
+          <select id="signal-type">
+            <option value="">All types</option>
+            <option value="pricing">Pricing</option>
+            <option value="product">Product</option>
+            <option value="hiring">Hiring</option>
+            <option value="partnership">Partnership</option>
+            <option value="funding">Funding</option>
+            <option value="operations">Operations</option>
+            <option value="regulatory">Regulatory</option>
+            <option value="market">Market</option>
+          </select>
+        </label>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Importance</th>
+              <th>Type</th>
+              <th>Sentiment</th>
+              <th>Headline</th>
+              <th>Competitor</th>
+            </tr>
+          </thead>
+          <tbody id="signal-table"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="view-alerts" class="view">
+      <div class="toolbar">
+        <label>
+          Severity
+          <select id="alert-severity">
+            <option value="">All severities</option>
+            <option value="critical">Critical</option>
+            <option value="high">High</option>
+            <option value="medium">Medium</option>
+            <option value="low">Low</option>
+          </select>
+        </label>
+        <a class="text-link" href="/api/n8n/digest" target="_blank" rel="noreferrer">Open n8n digest JSON</a>
+      </div>
+      <div id="alert-list" class="stack"></div>
+    </section>
+  </main>
+
+  <p id="status-line" class="status-line" aria-live="polite"></p>
+  <script src="/static/config.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>
