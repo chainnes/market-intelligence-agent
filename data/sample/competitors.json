@@ -1,0 +1,34 @@
+{
+  "dataset": "SAMPLE / SYNTHETIC",
+  "disclaimer": "All competitor names, URLs, and market events in this file are fictional sample data for local demos. They are not real companies or news.",
+  "competitors": [
+    {
+      "id": "helioforge",
+      "name": "HelioForge Energy",
+      "website": "https://example.invalid/helioforge",
+      "sector": "Distributed solar and storage",
+      "notes": "SAMPLE competitor. Fictional rooftop solar and battery vendor."
+    },
+    {
+      "id": "verdant",
+      "name": "Verdant Circuit",
+      "website": "https://example.invalid/verdant-circuit",
+      "sector": "Climate software",
+      "notes": "SAMPLE competitor. Fictional carbon accounting and grid analytics platform."
+    },
+    {
+      "id": "northwind",
+      "name": "Northwind Microgrids",
+      "website": "https://example.invalid/northwind",
+      "sector": "Community microgrids",
+      "notes": "SAMPLE competitor. Fictional municipal microgrid operator."
+    },
+    {
+      "id": "lumen",
+      "name": "Lumen Habitat Co.",
+      "website": "https://example.invalid/lumen-habitat",
+      "sector": "Resilient housing systems",
+      "notes": "SAMPLE competitor. Fictional modular habitat and water-reuse systems vendor."
+    }
+  ]
+}

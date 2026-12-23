@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>SAMPLE Competitor Blog Roundup (synthetic)</title>
+    <link>https://example.invalid/sample-competitor-blogs</link>
+    <description>SAMPLE / SYNTHETIC RSS feed of fictional competitor blog posts.</description>
+    <item>
+      <title>SAMPLE: HelioForge hiring 40 field technicians for West region expansion</title>
+      <link>https://example.invalid/sample/helioforge-hiring</link>
+      <guid>sample-helioforge-hiring</guid>
+      <pubDate>Fri, 18 Dec 2026 10:00:00 GMT</pubDate>
+      <description>SAMPLE SYNTHETIC: HelioForge Energy posted 40 field technician roles and opened a fictional training hub. The hiring surge follows the battery price cut and signals a push into new installer territories.</description>
+    </item>
+    <item>
+      <title>SAMPLE: Verdant Circuit publishes open methodology for hourly emissions factors</title>
+      <link>https://example.invalid/sample/verdant-methodology</link>
+      <guid>sample-verdant-methodology</guid>
+      <pubDate>Fri, 18 Dec 2026 14:20:00 GMT</pubDate>
+      <description>SAMPLE SYNTHETIC: Verdant Circuit published an open methodology note describing hourly emissions factors. The fictional post is positioned as a trust and standards play ahead of enterprise renewals.</description>
+    </item>
+    <item>
+      <title>SAMPLE: Northwind Microgrids reports a brief control-system outage</title>
+      <link>https://example.invalid/sample/northwind-outage</link>
+      <guid>sample-northwind-outage</guid>
+      <pubDate>Sat, 19 Dec 2026 07:05:00 GMT</pubDate>
+      <description>SAMPLE SYNTHETIC: Northwind Microgrids disclosed a 27-minute control-system outage on a fictional campus microgrid. Service was restored and a post-incident review is scheduled.</description>
+    </item>
+  </channel>
+</rss>

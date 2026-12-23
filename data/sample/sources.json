@@ -1,0 +1,40 @@
+{
+  "dataset": "SAMPLE / SYNTHETIC",
+  "sources": [
+    {
+      "id": "sample-climate-wire",
+      "name": "SAMPLE Climate Tech Wire",
+      "kind": "rss",
+      "path": "feeds/climate-tech-news.xml",
+      "url": "https://example.invalid/sample-climate-tech-wire"
+    },
+    {
+      "id": "sample-competitor-blogs",
+      "name": "SAMPLE Competitor Blog Roundup",
+      "kind": "rss",
+      "path": "feeds/competitor-blogs.xml",
+      "url": "https://example.invalid/sample-competitor-blogs"
+    },
+    {
+      "id": "sample-helioforge-page",
+      "name": "SAMPLE HelioForge pricing page",
+      "kind": "web",
+      "path": "pages/helioforge-pricing.html",
+      "url": "https://example.invalid/helioforge/pricing"
+    },
+    {
+      "id": "sample-verdant-page",
+      "name": "SAMPLE Verdant Circuit launch page",
+      "kind": "web",
+      "path": "pages/verdant-launch.html",
+      "url": "https://example.invalid/verdant-circuit/launch"
+    },
+    {
+      "id": "sample-lumen-page",
+      "name": "SAMPLE Lumen Habitat notice",
+      "kind": "web",
+      "path": "pages/lumen-delay.html",
+      "url": "https://example.invalid/lumen-habitat/notice"
+    }
+  ]
+}

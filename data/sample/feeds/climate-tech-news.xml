@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>SAMPLE Climate Tech Wire (synthetic)</title>
+    <link>https://example.invalid/sample-climate-tech-wire</link>
+    <description>SAMPLE / SYNTHETIC RSS feed. Fictional market headlines for local demos. Not real news.</description>
+    <item>
+      <title>SAMPLE: HelioForge Energy cuts residential battery pricing by 12 percent</title>
+      <link>https://example.invalid/sample/helioforge-battery-pricing</link>
+      <guid>sample-helioforge-battery-pricing</guid>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 GMT</pubDate>
+      <description>SAMPLE SYNTHETIC: HelioForge Energy announced a 12 percent price cut on its home battery line and a new installer discount tier. Analysts in this fictional scenario expect pressure on competing storage bundles.</description>
+    </item>
+    <item>
+      <title>SAMPLE: Verdant Circuit launches grid-aware carbon ledger for utilities</title>
+      <link>https://example.invalid/sample/verdant-carbon-ledger</link>
+      <guid>sample-verdant-carbon-ledger</guid>
+      <pubDate>Tue, 15 Dec 2026 11:30:00 GMT</pubDate>
+      <description>SAMPLE SYNTHETIC: Verdant Circuit released a utility carbon ledger with hourly grid matching. The fictional launch includes a public beta and a partnership with two regional cooperatives.</description>
+    </item>
+    <item>
+      <title>SAMPLE: Northwind Microgrids wins municipal resilience contract</title>
+      <link>https://example.invalid/sample/northwind-municipal-contract</link>
+      <guid>sample-northwind-municipal-contract</guid>
+      <pubDate>Wed, 16 Dec 2026 08:15:00 GMT</pubDate>
+      <description>SAMPLE SYNTHETIC: Northwind Microgrids was selected for a fictional city resilience program covering three neighborhoods. The award includes islanding tests and a five-year operations agreement.</description>
+    </item>
+    <item>
+      <title>SAMPLE: Lumen Habitat Co. delays water-reuse module after supplier outage</title>
+      <link>https://example.invalid/sample/lumen-supplier-delay</link>
+      <guid>sample-lumen-supplier-delay</guid>
+      <pubDate>Thu, 17 Dec 2026 16:45:00 GMT</pubDate>
+      <description>SAMPLE SYNTHETIC: Lumen Habitat Co. delayed shipments of its water-reuse module after a fictional supplier outage. The company cited a two-week slip and offered credits to preorder customers.</description>
+    </item>
+  </channel>
+</rss>
