@@ -121,3 +121,37 @@ migrations/          SQLite schema and Supabase migration
 tests/               Offline unit and API tests
 scripts/run_pipeline.py
 ```
+
+---
+
+## Portfolio summary
+
+**Market Intelligence Agent** is listed on [charlenecordero.com/portfolio](https://charlenecordero.com/portfolio) under **AI & Automation**.
+
+An automated Philippines and ASEAN market research workflow for solar and renewables, built as an Amazon QuickSuite agent on the WRI Global Power Plant Database.
+
+- **Portfolio status:** Prototype
+- **Live demo:** None published yet (Case study / demo available upon request)
+- **Portfolio tags:** Amazon QuickSuite
+
+## Tech stack
+
+- Amazon QuickSuite
+
+## Usage
+
+1. Run the pipeline on the sample data.
+2. Open the dashboard to read the generated briefs.
+
+## Roadmap
+
+- Scheduled research runs
+- More public data sources
+
+## License
+
+No license file is included yet. Until one is added, all rights are reserved by the author. Ask before reusing the code or content.
+
+## Author
+
+Charlene Cordero — [charlenecordero.com](https://charlenecordero.com) · [Portfolio](https://charlenecordero.com/portfolio) · GitHub [@chainnes](https://github.com/chainnes)
